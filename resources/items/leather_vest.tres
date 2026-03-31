@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3 uid="uid://e4t5u6v7w8x9z"]
+
+[ext_resource type="Script" path="res://resources/items/item_resource.gd" id="1_item"]
+
+[resource]
+script = ExtResource("1_item")
+item_name = "Leather Vest"
+description = "Basic protection against blades."
+item_type = "Armor"
+rarity = "Common"
+defense_bonus = 3.0
+health_bonus = 10.0

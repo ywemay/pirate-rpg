@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3 uid="uid://h7w8x9y0z1a2c"]
+
+[ext_resource type="Script" path="res://resources/items/item_resource.gd" id="1_item"]
+
+[resource]
+script = ExtResource("1_item")
+item_name = "Sea God's Charm"
+description = "Blessed by the depths themselves."
+item_type = "Accessory"
+rarity = "Legendary"
+health_bonus = 50.0
+defense_bonus = 8.0
+special_effect = "water_resistance"
+special_value = 0.5

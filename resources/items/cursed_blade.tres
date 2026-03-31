@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3 uid="uid://d3s4t5u6v7w8y"]
+
+[ext_resource type="Script" path="res://resources/items/item_resource.gd" id="1_item"]
+
+[resource]
+script = ExtResource("1_item")
+item_name = "Cursed Blade"
+description = "Drains life from enemies. The sea claims all debts."
+item_type = "Weapon"
+rarity = "Legendary"
+damage_bonus = 25.0
+special_effect = "lifesteal"
+special_value = 0.3

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3 uid="uid://f5u6v7w8x9y0a"]
+
+[ext_resource type="Script" path="res://resources/items/item_resource.gd" id="1_item"]
+
+[resource]
+script = ExtResource("1_item")
+item_name = "Captain's Coat"
+description = "Commands respect on any deck."
+item_type = "Armor"
+rarity = "Rare"
+defense_bonus = 12.0
+health_bonus = 30.0
+luck_bonus = 2.0

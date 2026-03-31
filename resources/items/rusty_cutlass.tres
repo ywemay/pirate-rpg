@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3 uid="uid://bq8w7x9y5z6a1"]
+
+[ext_resource type="Script" path="res://resources/items/item_resource.gd" id="1_item"]
+
+[resource]
+script = ExtResource("1_item")
+item_name = "Rusty Cutlass"
+description = "A worn blade, but better than nothing."
+item_type = "Weapon"
+rarity = "Common"
+damage_bonus = 5.0
